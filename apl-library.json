@@ -1,0 +1,20 @@
+{
+  "name": "django_enum",
+  "package": "django-enum",
+  "version": "1.0.0",
+  "title": "مكتبة django_enum — مكتبة django_enum للغة APL للغة APL",
+  "description": "مكتبة django_enum للغة APL. كلمات عربية للغة APL تلف حزمة django_enum.",
+  "entry": "django_enum_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-enum"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_enum"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_enum"
+}
